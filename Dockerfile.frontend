@@ -1,0 +1,10 @@
+# Берем минимальный образ nginx
+FROM nginx:alpine
+
+# Копируем наши статические файлы в стандартную директорию nginx
+COPY frontend/ /usr/share/nginx/html
+
+# Экспонируем порт 80
+EXPOSE 80
+
+# Nginx уже запускается по умолчанию

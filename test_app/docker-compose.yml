@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  test_app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: test_app
+    ports:
+      - "8000:8000"
